@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+memory/long_term.json
+.git/
+check_*.py
+test_*.py
+audit.py
+tools/add_*.py
+tools/fix_*.py
+*.bat
+ponytail_skill.md
